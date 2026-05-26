@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="text-center mt-5">
+
+    <h1 class="display-3 fw-bold">
+        Sistema de Gestión
+    </h1>
+
+    <p class="lead">
+        Administración de miembros y tareas
+    </p>
+
+    <div class="mt-4">
+
+        <a href="{{ url_for('bp_miembro.index') }}"
+           class="btn btn-primary btn-lg me-3">
+
+            Gestionar Miembros
+
+        </a>
+
+        <a href="{{ url_for('bp_tarea.index') }}"
+           class="btn btn-success btn-lg">
+
+            Gestionar Tareas
+
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}
